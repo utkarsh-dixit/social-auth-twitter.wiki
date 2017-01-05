@@ -74,8 +74,7 @@
 <ul>
 	<li>The module settings can be configured on <em>/admin/config/social-api/social-auth/twitter</em></li>
 	<li>Add your Consumer Key and Consumer Secret (from step 1) to the module settings</li>
-	<li>You probably also want to check your Drupal account settings at <em>/admin/config/people/accounts</em> and provide permission for specified roles to autotweet</li>
-	<li>Now you can add Reaction Rules, specifying the event and the conditions. Then, you can add the action <em>Tweet</em> and add the status text value. For example, putting the value <em>"node.title.value" </em>in the Action:Tweet Tweet Content Data Selector for a rule that fires when new content is created (<em>rules_entity_insert:node</em>) would tweet the title of the new node when it is created.</li>
+	<li>You probably also want to check your Drupal account settings at <em>/admin/config/people/accounts</em>  , making sure that visitors can create accounts</li>
 </ul>
 
 <h2>Support requests</h2>
