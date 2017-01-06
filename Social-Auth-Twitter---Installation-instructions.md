@@ -16,6 +16,7 @@
 
 <ul>
 	<li>Create a new app on <a href="https://apps.twitter.com/">https://apps.twitter.com</a></li>
+        <li>Enable the Twitter App to request email address from users. The option could be enabled in Permission Section.</li>
 	<li>You do not need to specify a valid callback url as Twitter does not check if this value is matched in the request. Just make sure it is not a local url, like <em>localhost</em></li>
 </ul>
 
